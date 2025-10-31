@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(9, 9, 48);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+nav {
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 77px;
+    background-color: rgb(10, 10, 35);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    list-style: none;
+    margin: 0 23px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li a:hover {
+    color: lavender;
+    font-size: 1.01rem;
+}
+
+main hr {
+    border: 0;
+    background-color: #9c97f1;
+    height: 1.2px;
+    margin: 40px 84px;
+}
+
+.left {
+    font-size: 1.9rem;
+}
+
+.firstsection {
+    display: flex;
+    justify-content: space-around;
+    margin: 80px 0;
+
+}
+
+.firstsection>div {
+    width: 40%;
+
+}
+
+.leftsection {
+    font-size: 3rem;
+    margin: 30px 0;
+    justify-content: center;
+}
+
+.leftsection .btn {
+    padding: 12px;
+    border-radius: 6px;
+    border: 3px solid white;
+    font-size: 25px;
+    cursor: pointer;
+    background-color: #1e2167;
+}
+
+.rightsection img {
+    height: 350px;
+    width: 420px;
+}
+
+.purple {
+    color: rgb(113, 73, 150);
+}
+
+.text-gray {
+    color: grey;
+}
+
+#element {
+    color: rgb(94, 44, 141);
+}
+
+.secondsection {
+    max-width: 80vw;
+    margin: auto;
+    height: 80vh;
+}
+
+.secondsection h1 {
+    font-size: 1.8rem;
+}
+
+.secondsection .box {
+    background-color: white;
+    width: 75vw;
+    height: 2px;
+    margin: 56px 0;
+    display: flex;
+}
+
+.secondsection .vertical {
+    height: 93px;
+    width: 1px;
+    background-color: white;
+    margin: 0 100px;
+}
+
+.image-top {
+    width: 30px;
+    position: relative;
+    top: -32px;
+    left: -5px;
+}
+
+.vertical-title {
+    position: relative;
+    top: 75px;
+    width: 150px;
+
+}
+
+.vertical-desc {
+    top: 90px;
+    color: grey;
+    width: 150px;
+    font-size: 9px;
+    position: relative;
+}
+
+footer {
+    background-color: rgb(22, 22, 59);
+
+}
+
+.footer {
+    display: flex;
+    padding: 23px 122px;
+    justify-content: space-evenly;
+    background-color: rgb(26, 29, 39);
+    ;
+}
+
+.footer ul {
+    list-style: none;
+}
+
+.footer>div {
+    width: 223px;
+}
+
+footer .rights {
+    text-align: center;
+    background-color: rgb(26, 29, 39);
+    padding: 12px 0;
+}
